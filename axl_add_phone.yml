@@ -1,6 +1,6 @@
 ---
 - name: AXL Add Phone
-  hosts: HQCluster
+  hosts: 10.80.11.100
   connection: local
   gather_facts: false
 
